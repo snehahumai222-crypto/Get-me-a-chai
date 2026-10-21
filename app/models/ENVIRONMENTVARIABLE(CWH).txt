@@ -1,0 +1,7 @@
+This video by CodeWithHarry provides a practical guide on using Environment Variables in Next.js. Here is a summary of the key concepts discussed:
+
+Purpose of Environment Variables (0:53 - 1:46): They are used to manage sensitive information (like API keys and database credentials) separately from your codebase. This prevents accidental exposure when pushing code to platforms like GitHub.
+Defining Variables (0:56 - 2:00): You can store these in a .env file in your project's root directory. These are accessed via process.env.VARIABLE_NAME on the server side.
+Client vs. Server Components (3:40 - 5:29): By default, environment variables are only available on the server. To expose a variable to the client side (browser), you must prefix it with NEXT_PUBLIC_.
+Loading Priority (6:57 - 8:10): The system prioritizes .env.local files, which are useful for keeping development-specific credentials separate from production settings.
+Important Security Warning (6:27 - 6:45): Do not use the NEXT_PUBLIC_ prefix for highly sensitive secrets, as this makes them part of the JavaScript bundle, which is visible in the browser.

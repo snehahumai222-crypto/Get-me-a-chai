@@ -1,0 +1,5 @@
+Global Styling (1:08-1:38): Uses the globals.css file to apply consistent styles throughout the entire application. It is imported directly into the main .js layout file.
+CSS Modules (1:45-2:43): Ideal for component-level styling. By naming files with the .module.css extension, you can create scoped classes that do not conflict with other parts of the application.
+Styled JSX (3:30-4:50): A built-in Next.js feature (by Vercel) that allows you to write CSS directly within your components using backticks. Note that this requires the 'use client' directive at the top of your file. You can also use the global attribute (6:15-6:35) if you need to apply these styles across the entire page.
+Personal Recommendation:
+CodeWithHarry shares that he personally prefers Tailwind CSS (7:12-7:35) for most projects. He highlights that its utility-first approach helps solve common CSS headaches efficiently for both global and localized styling needs.
